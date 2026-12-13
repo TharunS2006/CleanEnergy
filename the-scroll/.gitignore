@@ -1,0 +1,4 @@
+.hyperframes/
+snapshots/
+renders/*-raw.mp4
+node_modules/
