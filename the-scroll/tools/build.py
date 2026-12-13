@@ -99,7 +99,7 @@ def scene_file(n, motion, text, cyan):
                 tl.append(f'tl.to("#{sid}-w0",{{opacity:{0.2 if k%2==0 else 1},duration:0.01}},{t});')
             exit_end = 7.4
         else:
-            t0 = off + (2.5 if n == 1 else 0.8)
+            t0 = off + (2.5 if n == 1 else (0.2 if n == 15 else 0.8))
             if len(words) <= 5:
                 for wi in range(len(words)):
                     tl.append(f'tl.fromTo("#{sid}-w{wi}",{{opacity:0,y:14}},{{opacity:1,y:0,duration:0.35,ease:"power2.out"}},{t0+wi*0.12:.2f});')
@@ -108,6 +108,8 @@ def scene_file(n, motion, text, cyan):
                 tl.append(f'tl.set("#{sid}-card .w",{{opacity:1}},0);')
         if n == 24:
             exit_end = 178.0 - start
+        if n == 15:   # key line: on screen from 105.2 s, held through the dissolve into Scene 16 (out by 112.4 s)
+            exit_end = dur - 0.1
         tl.append(f'tl.to("#{sid}-line",{{opacity:0,duration:0.4,ease:"power1.in"}},{exit_end-0.4:.2f});')
     dot = ""
     if n == 24:

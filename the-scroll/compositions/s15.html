@@ -26,9 +26,9 @@
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#s15-cam",{scale:1.06},{scale:1.13,duration:8.3,ease:"none"},0);
     tl.fromTo("#s15-fade",{opacity:0},{opacity:1,duration:0.8,ease:"none"},0);
-    tl.fromTo("#s15-line",{opacity:0,y:14},{opacity:1,y:0,duration:0.6,ease:"power2.out"},1.60);
+    tl.fromTo("#s15-line",{opacity:0,y:14},{opacity:1,y:0,duration:0.6,ease:"power2.out"},1.00);
     tl.set("#s15-card .w",{opacity:1},0);
-    tl.to("#s15-line",{opacity:0,duration:0.4,ease:"power1.in"},7.00);
+    tl.to("#s15-line",{opacity:0,duration:0.4,ease:"power1.in"},7.80);
     tl.set({},{},8.3);
     window.__timelines["s15"] = tl;
   </script>
