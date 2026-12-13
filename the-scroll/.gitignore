@@ -3,3 +3,4 @@ snapshots/
 renders/*-raw.mp4
 node_modules/
 renders/work-*/
+renders/.*hf-transaction*/
